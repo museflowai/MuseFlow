@@ -1,4 +1,4 @@
-MuseFlow 1.2 - asystent AI do problemów z Linuxem i Windowsem
+MuseFlow 1.1 - asystent AI do problemów z Linuxem i Windowsem
 =============================================================
 
 Co to jest
@@ -12,7 +12,7 @@ Zawartość
   dark.qss, light.qss      wygląd (CSS dla Qt; F5 w programie przeładowuje style)
   museflow.svg             ikona (Linux)
   museflow.ico             ikona (Windows: skróty, pasek zadań, instalator)
-  requirements.txt         zależności Pythona (PySide6)
+  requirements.txt         zależności Pythona (PySide6, psutil)
 
   Linux:
   build_linux.sh           buduje program (PyInstaller)
@@ -57,14 +57,14 @@ WINDOWS 10 / 11
           który możesz wysłać na inny komputer; brakujący Inno Setup zainstaluje się sam)
 
 
-ZDJĘCIA (nowość w 1.1)
+ZDJĘCIA
   Kliknij 📎 obok pola wpisywania, wklej obraz przez Ctrl+V (np. zrzut ekranu z błędem)
   albo przeciągnij plik ze zdjęciem na pole wpisywania. Do 5 zdjęć w jednej wiadomości.
   Zdjęcia są zmniejszane (dłuższy bok max 1568 px) przed wysłaniem.
   Zdjęcia rozumieją: Claude, modele OpenAI z obsługą obrazów oraz modele Ollamy z wizją
   (np. gemma3:4b, llava, llama3.2-vision, moondream; do pobrania w Ustawieniach -> Ollama).
 
-HISTORIA CZATÓW (nowość w 1.1)
+HISTORIA CZATÓW
   Każda rozmowa zapisuje się sama. Lista jest w panelu bocznym: kliknij, aby ją otworzyć
   i kontynuować. Pole "Szukaj w czatach" przeszukuje tytuły i treść. "Nowy czat" zaczyna
   pustą rozmowę.
@@ -82,7 +82,7 @@ HISTORIA CZATÓW (nowość w 1.1)
   Pliki nie są szyfrowane. Aktualizacja programu ich nie usuwa.
 
 
-DUAL MIND (nowość w 1.2): jeden AI poprawia drugiego
+DUAL MIND: jeden AI poprawia drugiego
   Włączasz przyciskiem 🧠 przy polu wpisywania (świeci się, gdy jest włączony) albo w
   Ustawienia -> Dual Mind. Działa tak:
     1. Autor (A) pisze odpowiedź.
